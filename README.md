@@ -1,0 +1,129 @@
+# SpendWise – Personal Expense Tracker
+
+SpendWise is a MERN stack personal expense tracker that helps users manage their daily expenses, monitor spending patterns, and interact with an AI-powered financial assistant.
+
+## Features
+
+- **User Authentication:** Register and log in securely.
+- **Transaction Management:** Add and view income and expense transactions.
+- **Analytics Dashboard:** View spending information and financial summaries.
+- **Budget Tracking:** Manage personal budgets.
+- **AI Financial Assistant:** Ask questions about spending and transactions using an AI-powered chat assistant.
+
+## Technology Stack
+
+| Component | Technologies |
+|---|---|
+| Frontend | React, Vite, CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | JSON Web Tokens (JWT) |
+| AI Integration | Groq API |
+
+## Project Structure
+
+```text
+SpendWise/
+├── backend/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── index.html
+│   └── package.json
+│
+└── .gitignore
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/syedareshmi0608-stack/SpendWise.git
+cd SpendWise
+```
+
+### 2. Set up the backend
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the backend folder and configure:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+GROQ_API_KEY=your_groq_api_key
+```
+
+Start the backend:
+
+```bash
+node server.js
+```
+
+The backend runs on port `5000`.
+
+### 3. Set up the frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## Testing and Validation
+
+- Verified backend server startup.
+- Verified successful MongoDB connection.
+- Tested the AI chat API using PowerShell.
+- Checked the AI assistant's ability to respond using transaction information.
+- Reviewed frontend and backend transaction handling.
+
+## Code0 Experience
+
+Code0 was used as an AI-assisted development and code-understanding tool.
+
+Key activities:
+
+1. **Repository Analysis:** Used Code0 to understand the project structure, application architecture, and communication between frontend and backend.
+2. **Transaction Deletion Investigation:** Used Code0 to investigate why deleting a transaction from the interface did not remove it from MongoDB. Identified the missing backend DELETE endpoint.
+3. **Security Review:** Used Code0 to identify exposed environment credentials and review secret-management practices. Rotated credentials and configured Git ignore rules to prevent environment files from being committed.
+
+The suggested findings were reviewed against the project code and manually tested where applicable.
+
+## Known Limitations
+
+- Transaction deletion currently updates the frontend interface but is not yet implemented as a persistent MongoDB deletion operation.
+- Additional validation, automated testing, and security improvements are needed.
+
+## Future Improvements
+
+- Implement complete transaction deletion and editing APIs.
+- Add automated backend and frontend tests.
+- Improve input validation and error handling.
+- Add transaction filtering and pagination.
+- Improve budget persistence and analytics.
+- Strengthen API security and performance.
+
+## Author
+
+**Syeda Reshmi**
+
+GitHub: [syedareshmi0608-stack](https://github.com/syedareshmi0608-stack)
+
+---
+
+*SpendWise – Track smarter. Spend better.*
