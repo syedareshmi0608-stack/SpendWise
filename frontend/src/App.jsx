@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import Auth from './Auth'
+const API_URL = 'https://spendwise-cvdy.onrender.com'
 
 
 const categories = [
