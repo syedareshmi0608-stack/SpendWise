@@ -1,5 +1,5 @@
 import { useState } from 'react'
-
+const API_URL = 'https://spendwise-cvdy.onrender.com'
 function Auth({ onAuth }) {
   const [mode, setMode] = useState('login')
   const [name, setName] = useState('')
