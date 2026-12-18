@@ -127,3 +127,39 @@ GitHub: [syedareshmi0608-stack](https://github.com/syedareshmi0608-stack)
 ---
 
 *SpendWise – Track smarter. Spend better.*
+
+## Screenshots
+
+### Application Screenshots
+
+![Screenshot 1](Screenshots/Screenshot%202026-12-18%20112933.png)
+
+![Screenshot 2](Screenshots/Screenshot%202026-12-18%20112956.png)
+
+![Screenshot 3](Screenshots/Screenshot%202026-12-18%20113104.png)
+
+![Screenshot 4](Screenshots/Screenshot%202026-12-18%20113137.png)
+
+![Screenshot 5](Screenshots/Screenshot%202026-12-18%20113204.png)
+
+![Screenshot 6](Screenshots/Screenshot%202026-12-18%20113223.png)
+
+![Screenshot 7](Screenshots/Screenshot%202026-12-18%20113247.png)
+
+![Screenshot 8](Screenshots/Screenshot%202026-12-18%20113313.png)
+
+![Screenshot 9](Screenshots/Screenshot%202026-12-18%20113336.png)
+
+![Screenshot 10](Screenshots/Screenshot%202026-12-18%20113355.png)
+
+![Screenshot 11](Screenshots/Screenshot%202026-12-18%20113420.png)
+
+![Screenshot 12](Screenshots/Screenshot%202026-12-18%20113450.png)
+
+![Screenshot 13](Screenshots/Screenshot%202026-12-18%20113509.png)
+
+![Screenshot 14](Screenshots/Screenshot%202026-12-18%20113545.png)
+
+![Screenshot 15](Screenshots/Screenshot%202026-12-18%20113601.png)
+
+![Screenshot 16](Screenshots/Screenshot%202026-12-18%20113625.png)
