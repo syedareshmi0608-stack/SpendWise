@@ -104,18 +104,20 @@ Key activities:
 
 The suggested findings were reviewed against the project code and manually tested where applicable.
 
+
 ## Known Limitations
 
-- Transaction deletion currently updates the frontend interface but is not yet implemented as a persistent MongoDB deletion operation.
-- Additional validation, automated testing, and security improvements are needed.
+- Automated testing coverage can be improved.
+- Additional input validation and error handling can be added.
+- Security enhancements such as API rate limiting can be implemented.
+- Budget data persistence and management can be improved.
 
 ## Future Improvements
 
-- Implement complete transaction deletion and editing APIs.
-- Add automated backend and frontend tests.
+- Add comprehensive automated tests for frontend and backend workflows.
 - Improve input validation and error handling.
-- Add transaction filtering and pagination.
-- Improve budget persistence and analytics.
+- Implement transaction filtering and pagination.
+- Improve budget management and persistent storage.
 - Strengthen API security and performance.
 
 ## Author
